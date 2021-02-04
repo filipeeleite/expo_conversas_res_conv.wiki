@@ -27,17 +27,19 @@ A aplicação carrega diversas variáveis na memória:
 - `blockTextoMostra()` - Constrói o texto da mostra
 - `constructorSelecaoDivArtistas()` - Constrói o menu de seleção dos artistas
 - `constructorDivArtista()`- Constrói as sessões dos artistas
-- `pageLoaded` - para carregar devidamente o estado inicial da aplicação
-- `logoPlayState`- para saber que a animação da logomarca foi executada
-- `menuArtistsIsOpen` - variavel para função `menuArtists()` que abre e fecha o este menu
-- `clientDesktop`- Boolean que define se aplicação funcionará para ambiente Desktop
-- `localStorage.changeToEnglish` - Boolean que define se a próxima interação com `changeLang()` exibirá elementos em português ou não (setar língua da aplicação)
-- `selecaoDivInnerHTML` - string que preenche o menu de seleção do artista
-- `iD_artistaSelecionado` - string que representa o número do artista que deve ser exibido no momento (clicando no menu, recebendo QR code ou lendo url)
+- `pageLoaded` - *Boolean* para carregar devidamente o estado inicial da aplicação
+- `logoPlayState`- *Boolean* para saber que a animação da logomarca foi executada
+- `menuArtistsIsOpen` - *Boolean* para função `menuArtists()` que abre e fecha o este menu
+- `clientDesktop`- *Boolean* que define se aplicação funcionará para ambiente Desktop
+- `localStorage.changeToEnglish` - *Boolean* que define se a próxima interação com `changeLang()` exibirá elementos em português ou não (setar língua da aplicação)
+- `selecaoDivInnerHTML` - *string* que preenche o menu de seleção do artista
+- `iD_artistaSelecionado` - *string* que representa o número do artista que deve ser exibido no momento (clicando no menu, recebendo QR code ou lendo url)
+- `modeChangedAlerted` - *Boolean* se usuário foi alertado sobre mudança de modo desktop ou mobile - (para `setInterval()` não executar novos alertas depois que o primeiro executar)
 ####
 - Se a aplicação ler `#en`na url, vai ser setada para Inglês
 - Se a aplicação ler `#artista_xx`, vai chamar abertura da respectiva página do artista
 - Se `clientDesktop == true` vai rodar animação da logo
 - Se `clientDesktop == true && url index` vai abrir página de texto da mostra
+
 ####
 - Aplicação fica sempre testando se a janela foi modificada para outro formato de tela (mobile para desktop ou desktop para mobile), caso seja, irá alertar o usuário para que atualize o browser e carregue as variáveis corretas e a aplicação controle o DOM corretamente.
